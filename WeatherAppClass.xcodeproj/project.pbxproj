@@ -1,0 +1,555 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		996BC2982F19CDC400C4A68C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 996BC2822F19CDC200C4A68C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 996BC2892F19CDC200C4A68C;
+			remoteInfo = WeatherAppClass;
+		};
+		996BC2A22F19CDC400C4A68C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 996BC2822F19CDC200C4A68C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 996BC2892F19CDC200C4A68C;
+			remoteInfo = WeatherAppClass;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		996BC28A2F19CDC200C4A68C /* WeatherAppClass.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WeatherAppClass.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		996BC2972F19CDC400C4A68C /* WeatherAppClassTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WeatherAppClassTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		996BC2A12F19CDC400C4A68C /* WeatherAppClassUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WeatherAppClassUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		996BC28C2F19CDC200C4A68C /* WeatherAppClass */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = WeatherAppClass;
+			sourceTree = "<group>";
+		};
+		996BC29A2F19CDC400C4A68C /* WeatherAppClassTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = WeatherAppClassTests;
+			sourceTree = "<group>";
+		};
+		996BC2A42F19CDC400C4A68C /* WeatherAppClassUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = WeatherAppClassUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		996BC2872F19CDC200C4A68C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		996BC2942F19CDC400C4A68C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		996BC29E2F19CDC400C4A68C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		996BC2812F19CDC200C4A68C = {
+			isa = PBXGroup;
+			children = (
+				996BC28C2F19CDC200C4A68C /* WeatherAppClass */,
+				996BC29A2F19CDC400C4A68C /* WeatherAppClassTests */,
+				996BC2A42F19CDC400C4A68C /* WeatherAppClassUITests */,
+				996BC28B2F19CDC200C4A68C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		996BC28B2F19CDC200C4A68C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				996BC28A2F19CDC200C4A68C /* WeatherAppClass.app */,
+				996BC2972F19CDC400C4A68C /* WeatherAppClassTests.xctest */,
+				996BC2A12F19CDC400C4A68C /* WeatherAppClassUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		996BC2892F19CDC200C4A68C /* WeatherAppClass */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 996BC2AB2F19CDC400C4A68C /* Build configuration list for PBXNativeTarget "WeatherAppClass" */;
+			buildPhases = (
+				996BC2862F19CDC200C4A68C /* Sources */,
+				996BC2872F19CDC200C4A68C /* Frameworks */,
+				996BC2882F19CDC200C4A68C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				996BC28C2F19CDC200C4A68C /* WeatherAppClass */,
+			);
+			name = WeatherAppClass;
+			packageProductDependencies = (
+			);
+			productName = WeatherAppClass;
+			productReference = 996BC28A2F19CDC200C4A68C /* WeatherAppClass.app */;
+			productType = "com.apple.product-type.application";
+		};
+		996BC2962F19CDC400C4A68C /* WeatherAppClassTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 996BC2AE2F19CDC400C4A68C /* Build configuration list for PBXNativeTarget "WeatherAppClassTests" */;
+			buildPhases = (
+				996BC2932F19CDC400C4A68C /* Sources */,
+				996BC2942F19CDC400C4A68C /* Frameworks */,
+				996BC2952F19CDC400C4A68C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				996BC2992F19CDC400C4A68C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				996BC29A2F19CDC400C4A68C /* WeatherAppClassTests */,
+			);
+			name = WeatherAppClassTests;
+			packageProductDependencies = (
+			);
+			productName = WeatherAppClassTests;
+			productReference = 996BC2972F19CDC400C4A68C /* WeatherAppClassTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		996BC2A02F19CDC400C4A68C /* WeatherAppClassUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 996BC2B12F19CDC400C4A68C /* Build configuration list for PBXNativeTarget "WeatherAppClassUITests" */;
+			buildPhases = (
+				996BC29D2F19CDC400C4A68C /* Sources */,
+				996BC29E2F19CDC400C4A68C /* Frameworks */,
+				996BC29F2F19CDC400C4A68C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				996BC2A32F19CDC400C4A68C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				996BC2A42F19CDC400C4A68C /* WeatherAppClassUITests */,
+			);
+			name = WeatherAppClassUITests;
+			packageProductDependencies = (
+			);
+			productName = WeatherAppClassUITests;
+			productReference = 996BC2A12F19CDC400C4A68C /* WeatherAppClassUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		996BC2822F19CDC200C4A68C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					996BC2892F19CDC200C4A68C = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					996BC2962F19CDC400C4A68C = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 996BC2892F19CDC200C4A68C;
+					};
+					996BC2A02F19CDC400C4A68C = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 996BC2892F19CDC200C4A68C;
+					};
+				};
+			};
+			buildConfigurationList = 996BC2852F19CDC200C4A68C /* Build configuration list for PBXProject "WeatherAppClass" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 996BC2812F19CDC200C4A68C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 996BC28B2F19CDC200C4A68C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				996BC2892F19CDC200C4A68C /* WeatherAppClass */,
+				996BC2962F19CDC400C4A68C /* WeatherAppClassTests */,
+				996BC2A02F19CDC400C4A68C /* WeatherAppClassUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		996BC2882F19CDC200C4A68C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		996BC2952F19CDC400C4A68C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		996BC29F2F19CDC400C4A68C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		996BC2862F19CDC200C4A68C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		996BC2932F19CDC400C4A68C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		996BC29D2F19CDC400C4A68C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		996BC2992F19CDC400C4A68C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 996BC2892F19CDC200C4A68C /* WeatherAppClass */;
+			targetProxy = 996BC2982F19CDC400C4A68C /* PBXContainerItemProxy */;
+		};
+		996BC2A32F19CDC400C4A68C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 996BC2892F19CDC200C4A68C /* WeatherAppClass */;
+			targetProxy = 996BC2A22F19CDC400C4A68C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		996BC2A92F19CDC400C4A68C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		996BC2AA2F19CDC400C4A68C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		996BC2AC2F19CDC400C4A68C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-08.WeatherAppClass";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		996BC2AD2F19CDC400C4A68C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-08.WeatherAppClass";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		996BC2AF2F19CDC400C4A68C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-08.WeatherAppClassTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WeatherAppClass.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WeatherAppClass";
+			};
+			name = Debug;
+		};
+		996BC2B02F19CDC400C4A68C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-08.WeatherAppClassTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WeatherAppClass.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WeatherAppClass";
+			};
+			name = Release;
+		};
+		996BC2B22F19CDC400C4A68C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-08.WeatherAppClassUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = WeatherAppClass;
+			};
+			name = Debug;
+		};
+		996BC2B32F19CDC400C4A68C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-08.WeatherAppClassUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = WeatherAppClass;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		996BC2852F19CDC200C4A68C /* Build configuration list for PBXProject "WeatherAppClass" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				996BC2A92F19CDC400C4A68C /* Debug */,
+				996BC2AA2F19CDC400C4A68C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		996BC2AB2F19CDC400C4A68C /* Build configuration list for PBXNativeTarget "WeatherAppClass" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				996BC2AC2F19CDC400C4A68C /* Debug */,
+				996BC2AD2F19CDC400C4A68C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		996BC2AE2F19CDC400C4A68C /* Build configuration list for PBXNativeTarget "WeatherAppClassTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				996BC2AF2F19CDC400C4A68C /* Debug */,
+				996BC2B02F19CDC400C4A68C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		996BC2B12F19CDC400C4A68C /* Build configuration list for PBXNativeTarget "WeatherAppClassUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				996BC2B22F19CDC400C4A68C /* Debug */,
+				996BC2B32F19CDC400C4A68C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 996BC2822F19CDC200C4A68C /* Project object */;
+}

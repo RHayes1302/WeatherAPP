@@ -1,0 +1,103 @@
+//
+//  WeatherViewModel.swift
+//  WeatherAppClass
+//
+//  Created by Ramone Hayes on 1/15/26.
+//
+
+import SwiftUI
+
+@MainActor
+class WeatherViewModel: ObservableObject {
+    @Published var searchText: String = ""
+    @Published var cityName: String = ""
+    @Published var dailyForecasts: [DayForecast] = []
+    @Published var isLoading: Bool = false
+    @Published var rideSafetyMessage: String = ""
+    @Published var rideSafetyColor: Color = .green
+
+    func searchWeather() async {
+        let query = searchText.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !query.isEmpty else { return }
+        
+        self.isLoading = true
+        
+        let encodedCity = query.addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed) ?? ""
+        let geocodingURL = "https://geocoding-api.open-meteo.com/v1/search?name=\(encodedCity)&count=1"
+        
+        do {
+            guard let gUrl = URL(string: geocodingURL) else { return }
+            let (gData, _) = try await URLSession.shared.data(from: gUrl)
+            let gResult = try JSONDecoder().decode(GeocodingResponse.self, from: gData)
+            
+            if let location = gResult.results?.first {
+                // API Parameters: windspeed_unit=mph
+                let weatherURL = "https://api.open-meteo.com/v1/forecast?latitude=\(location.latitude)&longitude=\(location.longitude)&current_weather=true&daily=weathercode,temperature_2m_max,temperature_2m_min&timezone=auto&temperature_unit=fahrenheit&windspeed_unit=mph"
+                
+                guard let wUrl = URL(string: weatherURL) else { return }
+                let (wData, _) = try await URLSession.shared.data(from: wUrl)
+                let wResult = try JSONDecoder().decode(ForecastResponse.self, from: wData)
+                
+                self.parseWeather(wResult, name: location.name)
+            }
+        } catch {
+            print("Weather error: \(error.localizedDescription)")
+        }
+        self.isLoading = false
+    }
+
+    private func parseWeather(_ result: ForecastResponse, name: String) {
+        self.cityName = name
+        let current = result.current_weather
+        
+        // Ride Safety Logic
+        if current.windspeed > 20 {
+            rideSafetyMessage = "DANGEROUS WINDS: HIGH RISK"
+            rideSafetyColor = .red
+        } else if current.windspeed > 12 {
+            rideSafetyMessage = "CAUTION: STICKY CONDITIONS"
+            rideSafetyColor = .yellow
+        } else {
+            rideSafetyMessage = "CLEAR TO RIDE: OPTIMAL"
+            rideSafetyColor = .green
+        }
+
+        var forecasts: [DayForecast] = []
+        for i in 0..<result.daily.time.count {
+            forecasts.append(DayForecast(
+                day: i == 0 ? "TODAY" : formatDate(result.daily.time[i]),
+                highTemp: "\(Int(result.daily.temperature_2m_max[i]))°F",
+                lowTemp: "\(Int(result.daily.temperature_2m_min[i]))°F",
+                iconName: mapWeatherCode(result.daily.weathercode[i])
+            ))
+        }
+        self.dailyForecasts = forecasts
+    }
+
+    private func formatDate(_ dateStr: String) -> String {
+        let formatter = DateFormatter()
+        formatter.dateFormat = "yyyy-MM-dd"
+        guard let date = formatter.date(from: dateStr) else { return dateStr }
+        formatter.dateFormat = "EEE"
+        return formatter.string(from: date).uppercased()
+    }
+
+    private func mapWeatherCode(_ code: Int) -> String {
+        switch code {
+        case 0: return "sun.max.fill"
+        case 1, 2, 3: return "cloud.sun.fill"
+        case 45, 48: return "cloud.fog.fill"
+        case 51...77: return "cloud.rain.fill"
+        case 80...99: return "cloud.bolt.rain.fill"
+        default: return "cloud.fill"
+        }
+    }
+
+    func reset() {
+        cityName = ""
+        searchText = ""
+        dailyForecasts = []
+        rideSafetyMessage = ""      // ADDED: Clears the safety banner
+        rideSafetyColor = .green     // ADDED: Resets the color
+    }
+}
